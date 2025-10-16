@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWrapper.Api", "src\MyWrapper.Api\MyWrapper.Api.csproj", "{0469B347-5666-4E9E-AEA7-F02F3CBC294C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWrapper.Application", "src\MyWrapper.Application\MyWrapper.Application.csproj", "{7008DBAB-91CF-4BB3-B1B3-1F73921DA5AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWrapper.Infrastructure", "src\MyWrapper.Infrastructure\MyWrapper.Infrastructure.csproj", "{BCFD7345-E303-49CD-BF5E-D6C73978952D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWrapper.Shared", "src\MyWrapper.Shared\MyWrapper.Shared.csproj", "{EE64418E-1941-44F3-B269-EE77C0F29509}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyWrapper.Api.Tests", "tests\MyWrapper.Api.Tests\MyWrapper.Api.Tests.csproj", "{BCBA99DF-70A3-4F60-A124-BE2DEF58195A}"
+EndProject
+Global
+EndGlobal
